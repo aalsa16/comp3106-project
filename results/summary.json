@@ -1,0 +1,111 @@
+{
+  "min_change_status": {
+    "('large', 2)": {
+      "FEASIBLE": 5,
+      "OPTIMAL": 35,
+      "UNKNOWN": 0
+    },
+    "('large', 4)": {
+      "FEASIBLE": 24,
+      "OPTIMAL": 11,
+      "UNKNOWN": 5
+    },
+    "('small', 2)": {
+      "FEASIBLE": 0,
+      "OPTIMAL": 40,
+      "UNKNOWN": 0
+    },
+    "('small', 4)": {
+      "FEASIBLE": 2,
+      "OPTIMAL": 30,
+      "UNKNOWN": 8
+    }
+  },
+  "greedy_success_rate": 0.08125,
+  "greedy_success_by_duration": {
+    "2": 0.1375,
+    "4": 0.025
+  },
+  "caps": {
+    "cap+1": {
+      "n": 114,
+      "mean_reduction_pp": 0.014619883040935621,
+      "ci95": [
+        0.0,
+        0.036549707602339054
+      ],
+      "improved": 2,
+      "improved_frac": 0.017543859649122806,
+      "max_reduction_pp": 0.8333333333333304,
+      "max_R_drop": 1,
+      "by_duration_mean": {
+        "2": 0.02252252252252244,
+        "4": 0.0
+      },
+      "by_pattern_mean": {
+        "uniform": 0.0,
+        "weighted": 0.028735632183907945
+      }
+    },
+    "cap+2": {
+      "n": 114,
+      "mean_reduction_pp": 0.014619883040935621,
+      "ci95": [
+        0.0,
+        0.036549707602339054
+      ],
+      "improved": 2,
+      "improved_frac": 0.017543859649122806,
+      "max_reduction_pp": 0.8333333333333304,
+      "max_R_drop": 1,
+      "by_duration_mean": {
+        "2": 0.02252252252252244,
+        "4": 0.0
+      },
+      "by_pattern_mean": {
+        "uniform": 0.0,
+        "weighted": 0.028735632183907945
+      }
+    }
+  },
+  "cascade": [
+    {
+      "size": "large",
+      "closure_duration": 2,
+      "mean_displaced": 1.7714285714,
+      "mean_M": 5.1142857143
+    },
+    {
+      "size": "large",
+      "closure_duration": 4,
+      "mean_displaced": 2.4545454545,
+      "mean_M": 5.7272727273
+    },
+    {
+      "size": "small",
+      "closure_duration": 2,
+      "mean_displaced": 1.7,
+      "mean_M": 5.35
+    },
+    {
+      "size": "small",
+      "closure_duration": 4,
+      "mean_displaced": 2.9333333333,
+      "mean_M": 9.3
+    }
+  ],
+  "change_composition": {
+    "time": 1005,
+    "room_only": 117
+  },
+  "runtime": {
+    "mean": 1.2054409663469388,
+    "median": 0.3587557945,
+    "max": 5.092055446000001
+  },
+  "greedy_gap": {
+    "n": 13,
+    "mean_extra_M": 0.0,
+    "mean_extra_R": 0.0
+  }
+}

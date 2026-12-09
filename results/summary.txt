@@ -1,0 +1,81 @@
+======================================================================
+EXAM TIMETABLE REPAIR -- BENCHMARK SUMMARY
+======================================================================
+Scenarios: 160  (rows: 552)
+
+-- Minimum-change solver status by size x closure duration --
+status                  FEASIBLE  OPTIMAL  UNKNOWN
+size  closure_duration                            
+large 2                        5       35        0
+      4                       24       11        5
+small 2                        0       40        0
+      4                        2       30        8
+
+Minimum-change proved optimal: 116/160 scenarios
+Greedy baseline succeeded: 13/160 (8%)
+Greedy success by duration:
+closure_duration
+2    0.1375
+4    0.0250
+
+======================================================================
+MAIN RESULT: reduction in repeated-disruption rate from extra moves
+(paired vs minimum-change repair; qualifying = both proven optimal)
+======================================================================
+
+cap+1 vs min-change  (n=114 qualifying scenarios)
+  mean reduction: 0.01 pp [95% CI 0.00, 0.04]
+  scenarios improved: 2/114 (2%)
+  mean reduction | improved: 0.83 pp (max 0.83 pp, max R drop 1 students)
+  by duration:
+                      mean  count
+    closure_duration                 
+    2                 0.022523     74
+    4                 0.000000     40
+  by pattern:
+              mean  count
+    pattern                  
+    uniform   0.000000     56
+    weighted  0.028736     58
+
+cap+2 vs min-change  (n=114 qualifying scenarios)
+  mean reduction: 0.01 pp [95% CI 0.00, 0.04]
+  scenarios improved: 2/114 (2%)
+  mean reduction | improved: 0.83 pp (max 0.83 pp, max R drop 1 students)
+  by duration:
+                      mean  count
+    closure_duration                 
+    2                 0.022523     74
+    4                 0.000000     40
+  by pattern:
+              mean  count
+    pattern                  
+    uniform   0.000000     56
+    weighted  0.028736     58
+
+======================================================================
+Disruption by cell (proven scenarios): mean M, mean R, repeat-rate %
+======================================================================
+ size  pattern  duration  n  M_star  R_min  rf_min  R_cap2  rf_cap2
+large  uniform         2 18    5.17  22.61   11.31   22.61    11.31
+large  uniform         4  5    5.40  31.20   15.60   31.20    15.60
+large weighted         2 17    5.06  23.71   11.85   23.71    11.85
+large weighted         4  6    6.00  36.33   18.17   36.33    18.17
+small  uniform         2 20    5.35  41.10   34.25   41.10    34.25
+small  uniform         4 14    9.21  82.36   68.63   82.36    68.63
+small weighted         2 20    5.35  40.60   33.83   40.50    33.75
+small weighted         4 16    9.38  85.69   71.41   85.69    71.41
+
+-- Cascade: mean M vs mean #displaced (min-change, proven) --
+                        mean_displaced    mean_M
+size  closure_duration                          
+large 2                       1.771429  5.114286
+      4                       2.454545  5.727273
+small 2                       1.700000  5.350000
+      4                       2.933333  9.300000
+
+Change composition (min-change, all feasible): time changes 1005 (90%), room-only 117 (10%)
+
+Solve wall-time: mean 1.21s, median 0.36s, max 5.09s
+
+Greedy vs min-change where both available (n=13): mean extra M 0.00, mean extra R 0.00
